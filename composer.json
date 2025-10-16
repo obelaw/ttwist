@@ -1,0 +1,15 @@
+{
+    "name": "twist/twist",
+    "autoload": {
+        "psr-4": {
+            "Twist\\Twist\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Karim Mohamed",
+            "email": "komicho1996@gmail.com"
+        }
+    ],
+    "require": {}
+}
